@@ -1,0 +1,95 @@
+---
+title: VIGIL
+summary: A team project for the NASA Space Apps Challenge. It scans 25 years of Earth data for significant trends, and its AI Detective answers questions about what it finds.
+status: Complete
+statusNote: NASA Space Apps, Nov 2026
+order: 1
+tech: [Python, NumPy, SciPy, Claude API, React, TypeScript]
+role: Team project. I was responsible for the analysis and the AI Detective, and helped make the web viewer easier to use. I directed my parts and Claude wrote the code.
+repo: https://github.com/Gurnski/VIGIL
+demo: https://keepvigil.earth
+image: ../../assets/projects/VigilGlobe.png
+imageAlt: VIGIL's globe, showing South America, the Atlantic and Africa. Red and blue squares over the land show temperature trends, and white dots mark findings.
+---
+
+import { Image } from 'astro:assets';
+import flatMap from '../../assets/projects/VigilFlatMap.png';
+
+## What it does
+
+VIGIL looks for long-term changes across the planet without being told where to
+look. It covers 2001 to 2025 and eight variables, including temperature,
+rainfall, vegetation and snow cover. The data comes from NASA satellites and
+models, plus earthquake records from the US Geological Survey.
+
+It divides the Earth into a grid, tests each cell that has enough data, and
+ranks what it finds. Running thousands of tests will turn up some patterns by
+chance, so VIGIL corrects for the number it runs. Of 19,001 tests, 5,450 were
+still significant after that correction.
+
+You can explore the results on a globe or a flat map, see the evidence behind
+each one, or ask the AI Detective about them.
+
+## The team and my part
+
+VIGIL was the University of Plymouth Hackathon Team's entry for the "Be An Earth
+System Trend Detective!" challenge. I took part in person at City College
+Plymouth on 14 and 15 November 2026. The Windows app's basic shell, including
+its 3D globe, was built before the event. The data pipeline, analysis, AI
+Detective and web viewer were built during it.
+
+I was responsible for:
+
+- **The analysis:** this finds trends, sudden shifts, links between variables
+  and neighbouring areas with opposite trends, then ranks them all. A link shows
+  that two things are associated, not that one causes the other.
+- **The AI Detective:** this searches the findings to answer questions. Ordinary
+  code, not AI, then checks that every number in an answer matches the findings
+  it cites or the scan's details. If one doesn't, the answer isn't shown. The AI
+  never calculates the statistics.
+
+My teammates were responsible for the data pipeline, the main service, the web
+viewer, the Windows app and deployment. I also contributed to the web viewer, as
+described below.
+
+## Making it easier to use
+
+My design ideas focused on making VIGIL easier to use:
+
+- **Filtering by variable:** you can choose one variable, such as temperature,
+  and the findings list and the dots on the globe both update to match. This was
+  one of my contributions to the viewer.
+- **Phone layout:** on a phone, the first findings used to start below the first
+  screen. I chose a new layout with separate tabs for the globe, findings and
+  Detective, and contributed it to the viewer.
+- **Flat map:** relief shows the size of each change as a 3D column. I suggested
+  unfolding the globe into a flat map to make those columns easier to see, and a
+  teammate built it.
+- **Desktop layout:** my ideas also helped shape this.
+
+<figure>
+  <Image
+    src={flatMap}
+    alt="VIGIL's world map, tilted, with temperature trends as raised columns. Most are red, for warming, with the deepest reds across Europe, northern Asia and northern South America."
+    widths={[480, 640, 960, 1280]}
+    sizes="(min-width: 44rem) 640px, 100vw"
+  />
+  <figcaption>The flat map with relief on. Taller columns show larger changes.</figcaption>
+</figure>
+
+## How AI was used
+
+AI coding assistants wrote much of VIGIL's code. I directed the work on the
+analysis, the AI Detective and my changes to the web viewer, and Claude wrote
+the code. Claude also powers the AI Detective, choosing which findings to look
+up and wording the answers.
+
+## What was hard, and what I learned
+
+The team's biggest problems were with deploying VIGIL to AWS, which was a
+teammate's responsibility.
+
+For me, the biggest lesson was how to work as a team in one repository, which
+I'd never done before. I learned how to use branches properly and avoid merge
+conflicts. Each part of the code had an owner, to help keep us from editing the
+same files.

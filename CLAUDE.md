@@ -10,7 +10,7 @@ reviewing applications for software engineering internships, placements
 - Certificate of Higher Education in Mathematics, Imperial College London
 - Former Shift Leader at Tesco (2023–2026): team leadership, responsibility, working under pressure
 - GitHub: github.com/fordyyyx
-- Projects: Freightline (distribution/logistics simulator), Descent from Olympus (Python OOP dungeon crawler), others to be added
+- Projects: VIGIL (NASA Space Apps Challenge team project), Freightline (distribution/logistics simulator), Descent from Olympus (Python OOP dungeon crawler), others to be added
 
 ## How to work with me — the most important section
 
@@ -127,19 +127,28 @@ All agreed 2026-10-23 unless dated otherwise.
   so installed copies update.
 
 ### Content
-- Projects on site (in order): Descent from Olympus (featured), Freightline,
-  Strava Training Analysis, Solids of Constant Width (a second wide card,
-  set with `wide: true`). Freightline returns to the featured spot once it
-  has a stronger screenshot (routes on the map, expected within a few weeks
-  of 2026-10-23). F1 tracker (github.com/fordyyyx/F1Tracker, a rebuild in
-  progress) gets a card once its standings and command-line interface work
-  (agreed 2026-11-02).
+- Projects on site (in order, 2026-11-30): VIGIL (featured), Descent from
+  Olympus (wide), Freightline and Strava Training Analysis (side by side),
+  Solids of Constant Width (wide). Wide cards are set with `wide: true`.
+  Once Freightline has a stronger screenshot (routes on the map), decide
+  whether it should replace VIGIL as the featured project. F1 tracker
+  (github.com/fordyyyx/F1Tracker, a rebuild in progress) gets a card once its
+  standings and command-line interface work (agreed 2026-11-02).
 - Solids of Constant Width (2026-11-01): layered write-up of my Imperial
   poster at `/projects/solids-of-constant-width/`, dated "2022". It was
   individually assessed; credit my peer only as "a fellow student" unless
   they agree to be named. The poster itself isn't hosted, because it contains
   other authors' figures and the Imperial logo. Don't claim the £1 coin has
   rounded edges: the cited Plus article doesn't say so.
+- VIGIL (2026-11-30): my team's NASA Space Apps Challenge entry, at
+  `/projects/vigil/`. Don't name teammates or mention awards (we took part
+  but didn't win one). My areas were the analysis and the AI Detective: I
+  directed and Claude wrote the code. I also contributed to the web viewer
+  (variable filter and phone layout), and suggested the flat map, which a
+  teammate built. Don't claim I built the data pipeline, main service, Windows
+  app or deployment. "Built with" only lists tools from the parts I worked on,
+  and Skills doesn't change because of VIGIL. The team agreed to the links and
+  screenshots.
 - AI use is stated openly on each project page, describing my role
   accurately.
 - Skills shown as groups (Comfortable / Working knowledge / Learning /
@@ -226,4 +235,3 @@ All agreed 2026-10-23 unless dated otherwise.
 ### Planned follow-ups (after launch)
 - Add the F1Tracker project card once standings and the command-line
   interface work.
-- Update education with NASA Space Apps Challenge outcome.

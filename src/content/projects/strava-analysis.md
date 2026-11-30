@@ -3,7 +3,7 @@ title: Strava Training Analysis
 summary: SQL analysis of 228 of my own Strava activities from March 2023 to June 2026, across six sports.
 status: In progress
 statusNote: More analyses planned
-order: 3
+order: 4
 tech: [PostgreSQL, SQL, DBeaver]
 role: Solo project.
 repo: https://github.com/fordyyyx/strava-analysis-jun26
