@@ -13,10 +13,13 @@
   value: 3 years
   label: Leading shifts at Tesco
   opening: true
+- id: proxirra
+  value: Co-founder
+  label: Proxirra, software for local businesses
+  opening: true
 - id: python
   value: Python
   label: My main language
-  opening: true
 - id: imperial-computation
   value: 85%
   label: Introduction to Computation, Imperial
@@ -32,5 +35,5 @@
   icon: football
   entrance: charge
 - id: space-apps
-  value: Nov 2026
-  label: NASA Space Apps Challenge
+  value: Hackathon
+  label: NASA Space Apps Challenge 2026

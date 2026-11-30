@@ -1,4 +1,13 @@
 # Work experience, most recent first.
+- id: proxirra
+  role: Co-founder
+  organisation: Proxirra
+  dates: Nov 2026 – present
+  points:
+    - Co-founded Proxirra with two others, alongside my degree, to build web apps, internal tools and websites for businesses across Plymouth, Devon and Cornwall
+    - Responsible for running client projects, from first conversation to aftercare
+    - Directed the development of our internal app, with Claude writing the code, then tested its usability and requested changes
+    - Directed updates to our website's layout, sections and SEO, with Claude writing the code, after a co-founder built the first version
 - id: tesco
   role: Shift Leader
   organisation: Tesco Express

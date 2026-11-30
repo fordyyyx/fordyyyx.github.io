@@ -4,8 +4,8 @@
   institution: University of Plymouth
   dates: Sept 2026 – present
   points:
-    # TODO: confirm month, then update with what was built afterwards.
-    - Taking part in the NASA Space Apps Challenge hackathon, November 2026
+    - text: Took part in the 2026 NASA Space Apps Challenge, building VIGIL with a team
+      href: /projects/vigil/
 - id: imperial
   qualification: Certificate of Higher Education in Mathematics
   institution: Imperial College London
