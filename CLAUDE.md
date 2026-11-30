@@ -8,9 +8,10 @@ reviewing applications for software engineering internships, placements
 ## About the owner (for context — confirm before publishing any of it)
 - First-year BSc (Hons) Computer Science (with a Year in Industry), University of Plymouth, 2026 entry
 - Certificate of Higher Education in Mathematics, Imperial College London
+- Co-founder of Proxirra (since November 2026), which builds software for local businesses
 - Former Shift Leader at Tesco (2023–2026): team leadership, responsibility, working under pressure
 - GitHub: github.com/fordyyyx
-- Projects: VIGIL (NASA Space Apps Challenge team project), Freightline (distribution/logistics simulator), Descent from Olympus (Python OOP dungeon crawler), others to be added
+- Projects: VIGIL (NASA Space Apps Challenge team project), Proxirra (website and internal app), Freightline (distribution/logistics simulator), Descent from Olympus (Python OOP dungeon crawler), others to be added
 
 ## How to work with me — the most important section
 
@@ -127,9 +128,10 @@ All agreed 2026-10-23 unless dated otherwise.
   so installed copies update.
 
 ### Content
-- Projects on site (in order, 2026-11-30): VIGIL (featured), Descent from
-  Olympus (wide), Freightline and Strava Training Analysis (side by side),
-  Solids of Constant Width (wide). Wide cards are set with `wide: true`.
+- Projects on site (in order, 2026-11-30): VIGIL (featured), Proxirra (wide),
+  Descent from Olympus and Freightline (side by side), Strava Training
+  Analysis and Solids of Constant Width (side by side; Solids is no longer
+  wide). Wide cards are set with `wide: true`.
   Once Freightline has a stronger screenshot (routes on the map), decide
   whether it should replace VIGIL as the featured project. F1 tracker
   (github.com/fordyyyx/F1Tracker, a rebuild in progress) gets a card once its
@@ -149,6 +151,24 @@ All agreed 2026-10-23 unless dated otherwise.
   app or deployment. "Built with" only lists tools from the parts I worked on,
   and Skills doesn't change because of VIGIL. The team agreed to the links and
   screenshots.
+- Proxirra (2026-11-30): an Experience entry ("Co-founder", Nov 2026 –
+  present), plus one card and page for both the website and internal app, at
+  `/projects/proxirra/`. Say "co-founder" (there are three of us) and
+  "Proxirra", and don't use "Ltd" until it's incorporated.
+  - My role is running client projects, worded as a responsibility and not as
+    work already done for a client. I directed the internal app. A co-founder
+    built the first version of the website, then I directed changes to its
+    layout, sections and SEO. Claude wrote the code for my parts.
+  - Don't include co-founders' names, clients or potential clients (or anything
+    that could identify them), prices, income, links to private repos, details
+    of security weaknesses, or the names or locations of secrets.
+  - Keep security wording to what the review report supports: it was on a local
+    copy with made-up data and included a small load test.
+  - Only use app screenshots that are already public and show made-up data.
+    Always caption them "Made-up data", and don't use them on cards, which
+    can't show captions. The card uses the public homepage instead.
+  - My co-founders agreed to the mentions, app details, website link and public
+    screenshots.
 - AI use is stated openly on each project page, describing my role
   accurately.
 - Skills shown as groups (Comfortable / Working knowledge / Learning /
@@ -160,8 +180,9 @@ All agreed 2026-10-23 unless dated otherwise.
   separate version with it for direct applications (2026-10-23).
 - Contact: plain mailto link (no contact form), LinkedIn, GitHub.
   Strava (strava.com/athletes/116195932) linked from "Outside of code".
-- Stat chips: only true, approved facts; no vanity counts (e.g. "projects
-  shipped", dataset sizes).
+- Stat chips: the opening three are 93% (Imperial), 3 years (Tesco) and
+  Co-founder (Proxirra) (2026-11-30). Only true, approved facts; no vanity
+  counts (e.g. "projects shipped", dataset sizes).
 
 ### Design
 - Direction C "athletic data", kept restrained: crisp white (near-black in

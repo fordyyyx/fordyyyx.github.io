@@ -1,0 +1,98 @@
+---
+title: Proxirra
+summary: I co-founded Proxirra to build software for local businesses. I directed the development of our internal app and improvements to our website.
+status: In progress
+statusNote: Live and in use
+order: 2
+wide: true
+tech: [TypeScript, React, Next.js, Tailwind CSS, Supabase, PostgreSQL, Cloudflare]
+role: Co-founder. I directed the development of the internal app. A co-founder built the first version of the website, then I directed changes to its layout, sections and SEO. Claude wrote the code for my parts.
+demo: https://proxirra.co.uk
+image: ../../assets/projects/ProxirraWebsite.png
+imageAlt: Proxirra's homepage. On a dark blue panel with a curved right side, the headline reads "Software that works where your team does."
+imageInArticle: true
+---
+
+import { Image } from 'astro:assets';
+import dashboard from '../../assets/projects/ProxirraDashboard.webp';
+import website from '../../assets/projects/ProxirraWebsite.png';
+
+## What Proxirra does
+
+Proxirra builds web apps, internal tools and websites for businesses across
+Plymouth, Devon and Cornwall. I started it with two co-founders in November
+2026, alongside my degree. I'm responsible for running client projects, from
+first conversation to aftercare.
+
+## The internal app
+
+We use our own app to manage clients, projects, time, our calendar, money and
+admin. We chose its features around what we'd need to manage, with a dashboard
+to bring everything together.
+
+We could have used existing tools, but building tools like this is our business.
+If ours are good enough for clients, we should be using them ourselves.
+
+<figure>
+  <Image
+    src={dashboard}
+    alt="The app's dashboard. A list of things that need attention, including an overdue invoice and new enquiries, sits beside the week's hours and tasks. Calendar and money summaries are below."
+    widths={[480, 640, 960, 1280]}
+    sizes="(min-width: 44rem) 640px, 100vw"
+  />
+  <figcaption>The internal app's dashboard. Made-up data.</figcaption>
+</figure>
+
+These are some of the decisions and changes I pushed for:
+
+- **Working offline:** some of the businesses we want to work with have teams in
+  places with poor signal, so I pushed for offline use.
+- **Never a blank screen:** if the connection drops, a screen with a saved copy
+  shows its last synced version and how old it is. People still have something
+  to work from, and know how up to date it is. If there's no saved copy, they
+  see an offline message.
+- **Logging internal work:** while testing the app, I noticed that all time had
+  to be logged against a client. There was nowhere to log internal work, such as
+  building our own app and website. I asked for a change, so we added an
+  internal client for those hours.
+
+## Security
+
+I had Claude carry out a security review using a local copy of the app and
+made-up data. It covered access control, injection and cross-site scripting, and
+included a small load test. It led to a number of fixes.
+
+## The website
+
+A co-founder built the first version of our website. I then directed changes to
+its layout, sections and SEO, which helps people find it through search engines.
+
+<figure>
+  <Image
+    src={website}
+    alt={'Proxirra\'s homepage. On a dark blue panel with a curved right side, the headline reads "Software that works where your team does." Below it are a short introduction and a "Tell us what you need" button.'}
+    widths={[480, 640, 960, 1280]}
+    sizes="(min-width: 44rem) 640px, 100vw"
+  />
+  <figcaption>The Proxirra homepage.</figcaption>
+</figure>
+
+## How it's built
+
+The website and internal app are both built with TypeScript, React, Next.js and
+Tailwind CSS. They use Supabase, which provides a PostgreSQL database, and are
+hosted on Cloudflare.
+
+I directed the work on the internal app and my website changes, and Claude wrote
+the code.
+
+## What was hard
+
+Deploying the website was the hardest part, especially making sure secrets, such
+as private keys, were stored in the right places and could be read where they
+were needed.
+
+One problem was hard to spot. A secret for the Cloudflare preview seemed to be
+in the right place, but the preview needed it in a separate setting that was
+easy to miss. Without it there, the website didn't pass its automated checks at
+first.
